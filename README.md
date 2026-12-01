@@ -37,6 +37,7 @@ A curated list of awesome tools, apps, books, and resources for modern parents â
 ## Health & Wellness
 
 - [Parenting Translator](https://parentingtranslator.org/) - Science-backed advice from a developmental psychologist.
+- [Parenting by Science](https://parentingbyscience.org/) - Plain-language articles that each explain one peer-reviewed parenting study, linked to the paper.
 
 ## Parenting Communities
 
