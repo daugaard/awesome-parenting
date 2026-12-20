@@ -28,6 +28,7 @@ A curated list of awesome tools, apps, books, and resources for modern parents â
 - [Khan Academy Kids](https://learn.khanacademy.org/khan-academy-kids/) - Free, educational app for early learners.
 - [Osmo](https://www.playosmo.com/) - Learning games that blend physical and digital play.
 - [Duolingo ABC](https://www.duolingo.com/abc) - Learn to read with free phonics-based lessons.
+- [DrawMini](https://drawmini.com) - Free Paint 11 style drawing app in the browser for people without Windows, on Mac, Linux and Chromebook. No account, no AI, no tracking, work saved locally, with PNG export and layered projects.
 
 ## Daily Routines & Organization
 
