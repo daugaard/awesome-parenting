@@ -22,6 +22,7 @@ A curated list of awesome tools, apps, books, and resources for modern parents â
 - [Talea](https://readtalea.com) - âœ¨ AI-powered storytelling app that helps families create magical, personalized stories with beautiful illustrations and engaging narration.
 - [PBS Kids Games](https://pbskids.org/games/) - Fun, educational games featuring popular characters.
 - [Tonies](https://us.tonies.com/) - Screen-free audio storytelling toy for young kids.
+- [Favola](https://favo.la) - Personalised bilingual storybooks for children, written and illustrated around your child's name and what you want the story to teach.
 
 ## Learning & Development
 
