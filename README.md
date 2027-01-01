@@ -33,6 +33,7 @@ A curated list of awesome tools, apps, books, and resources for modern parents â
 
 - [Cozi](https://www.cozi.com/) - Family calendar, to-do lists, and meal planning.
 - [OurHome](https://ourhomeapp.com/) - Shared chores and rewards system for families.
+- [WishlistGPT](https://wishlistgpt.com) - Free wish lists made by chatting in ChatGPT: one link per child for grandparents and relatives, who mark what theyâ€™re getting.
 
 ## Health & Wellness
 
